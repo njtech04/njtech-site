@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #04091a;
+
+  --color-navy-50: #eef2ff;
+  --color-navy-100: #d8e1f5;
+  --color-navy-200: #adbce8;
+  --color-navy-300: #7290d4;
+  --color-navy-400: #4166b9;
+  --color-navy-500: #2147a0;
+  --color-navy-600: #163182;
+  --color-navy-700: #0e2262;
+  --color-navy-800: #081542;
+  --color-navy-900: #040d2a;
+  --color-navy-950: #020816;
+  /* Surface sombre élevée — héros, page contact, panneau du chatbot.
+     Volontairement un cran plus claire que navy-950 pour détacher ces
+     surfaces du fond de section. */
+  --color-surface-raised: #070d18;
+
+  --color-signal-50: #eff8ff;
+  --color-signal-100: #dbeefe;
+  --color-signal-200: #afe0fd;
+  --color-signal-300: #67c8fb;
+  --color-signal-400: #1db0f7;
+  --color-signal-500: #0397e7;
+  --color-signal-600: #0076c2;
+  --color-signal-700: #005f9e;
+  --color-signal-800: #044f82;
+  --color-signal-900: #09426c;
+
+  /* Fond des sections claires. Les cartes blanches s'y détachent, au lieu
+     de disparaître sur un fond blanc identique. */
+  --color-surface-muted: #f5f6f8;
+
+  /* Ombres — halo ambiant diffus plutôt qu'une ombre portée dure : la carte
+     semble posée sur la page, sans effet « collé au-dessus ». */
+  --shadow-card: 0 0 24px 4px rgb(2 8 22 / 0.05);
+  --shadow-card-hover: 0 4px 28px 2px rgb(2 8 22 / 0.1);
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: monospace;
+
+  /* Échelle typographique — texte courant et interface.
+     Chaque palier remplace un groupe de tailles qui ne différaient que de
+     quelques dixièmes de pixel. Utiliser ces tokens plutôt que des valeurs
+     arbitraires : text-eyebrow, text-caption, text-body, text-body-lg,
+     text-lead. */
+  --text-eyebrow: 0.625rem; /* 10px   — majuscules espacées, sur-titres   */
+  --text-caption: 0.72rem; /* 11.5px — mentions, légendes, méta          */
+  --text-body: 0.8125rem; /* 13px   — texte courant compact             */
+  --text-body-lg: 0.9rem; /* 14.4px — texte courant confortable         */
+  --text-lead: 1rem; /* 16px   — chapô, introductions              */
+
+  /* Titres. Le héros et les grands titres de page conservent leur
+     typographie fluide en clamp(), définie au cas par cas. */
+  --text-h4: 1.2rem; /* 19.2px */
+  --text-h3: 1.5rem; /* 24px   */
+  --text-h2: 2.25rem; /* 36px   */
+  --text-h1: 3rem; /* 48px   */
+}
+
+html,
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+/* ── Global keyboard focus ring ───────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-signal-500);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+::selection {
+  background: var(--color-signal-500);
+  color: #ffffff;
+}
+
+.text-gradient-signal {
+  background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 45%, #0284c7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-deep {
+  background: linear-gradient(135deg, #67c8fb 0%, #1db0f7 50%, #0284c7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Les navigateurs appliquent `cursor: default` aux <button>. On rétablit le
+   curseur main partout, plutôt que de l'ajouter au cas par cas — ce qui
+   laissait quatre boutons sans retour visuel. */
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+
+/* ── Cibles tactiles ───────────────────────────────────────────────────────
+   Sur écran tactile uniquement, garantit 44px de hauteur utile — seuil
+   recommandé par WCAG 2.5.5 et les Human Interface Guidelines. Les
+   pointeurs précis (souris, trackpad) ne sont pas concernés : la mise en
+   page desktop reste strictement identique. */
+@media (pointer: coarse) {
+  .tap-target {
+    min-height: 44px;
+    min-width: 44px;
+    align-items: center;
+  }
+  /* Ne force inline-flex que si l'élément n'a pas déjà son propre mode
+     d'affichage (grid, flex…), pour ne pas casser sa mise en page. */
+  .tap-target:not(.grid):not(.flex) {
+    display: inline-flex;
+  }
+}
+
+/* ── Lien d'évitement (accessibilité clavier) ──────────────────────────────
+   Hors écran par défaut, il apparaît en haut à gauche dès qu'il reçoit le
+   focus, permettant de sauter la navigation pour atteindre le contenu. */
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: -9999px;
+  z-index: 60;
+  padding: 0.75rem 1rem;
+  /* signal-700 plutôt que 500 : blanc sur 500 ne donne que 3,19:1. */
+  background: var(--color-signal-700);
+  color: #fff;
+  font-size: var(--text-body-lg);
+  font-weight: 600;
+  border-radius: 2px;
+}
+.skip-link:focus {
+  left: 1rem;
+}
+
+/* Dans @layer components : les utilitaires Tailwind (text-signal-700, etc.)
+   peuvent ainsi surcharger la couleur par défaut sur les fonds clairs. */
+@layer components {
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: var(--text-eyebrow);
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--color-signal-500);
+    font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  }
+  .section-label::before {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.55;
+  }
+}
+
+/* ── Grain texture for dark sections ──────────────────────────────────────── */
+.noise {
+  position: relative;
+}
+.noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.038;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  mix-blend-mode: soft-light;
+}
+
+/* ── CTA button shimmer on hover ──────────────────────────────────────────── */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.14) 50%,
+    transparent 60%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.45s ease;
+}
+.btn-shimmer:hover::after {
+  transform: translateX(100%);
+}
+
+/* ── Respect prefers-reduced-motion ──────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .btn-shimmer::after {
+    transition: none;
+    display: none;
+  }
+}

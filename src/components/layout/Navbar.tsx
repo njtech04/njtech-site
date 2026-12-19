@@ -1,0 +1,222 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Menu, X, ArrowRight } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import Container from "@/components/ui/Container";
+import Logo from "@/components/ui/Logo";
+import Button from "@/components/ui/Button";
+import { cn } from "@/lib/cn";
+import { contact, mailtoHref, mainNav as links } from "@/config/site";
+
+export default function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // Ferme le menu à la navigation
+  useEffect(() => setOpen(false), [pathname]);
+
+  // Bloque le défilement du body quand le menu est ouvert
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
+  // Ferme le menu avec la touche Échap
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && open) setOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const isDark = !scrolled;
+
+  return (
+    <>
+      <header
+        className={cn(
+          "fixed inset-x-0 top-0 z-50 transition-all duration-500",
+          scrolled
+            ? "border-navy-100/45 border-b bg-white/92 py-3 shadow-[0_1px_12px_rgba(10,31,68,0.07)] backdrop-blur-2xl"
+            : "bg-transparent py-5",
+        )}
+      >
+        <Container className="flex items-center justify-between">
+          <Logo dark={isDark} priority />
+
+          {/* Navigation desktop */}
+          <nav className="hidden items-center gap-0 lg:flex">
+            {links.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className={cn(
+                  "text-body relative px-4 py-2 font-medium tracking-[-0.005em] transition-colors duration-200",
+                  isDark ? "text-white/55 hover:text-white" : "text-navy-600 hover:text-navy-900",
+                  pathname === l.href && !isDark && "text-navy-900",
+                  pathname === l.href && isDark && "text-white",
+                )}
+              >
+                {l.label}
+                {pathname === l.href && (
+                  <span className="bg-signal-500 absolute inset-x-4 bottom-0 h-px rounded-full" />
+                )}
+              </Link>
+            ))}
+          </nav>
+
+          {/* Bouton d'action desktop */}
+          <div className="hidden items-center lg:flex">
+            <Link
+              href="/contact"
+              className={cn(
+                "btn-shimmer text-body inline-flex items-center gap-2 px-5 py-2.5 font-semibold transition-all duration-200 active:scale-[0.98]",
+                scrolled
+                  ? "bg-navy-950 hover:bg-navy-800 text-white"
+                  : "border border-white/[0.18] text-white/85 hover:border-white/40 hover:text-white",
+              )}
+            >
+              Nous contacter
+            </Link>
+          </div>
+
+          {/* Bouton hamburger mobile */}
+          <button
+            onClick={() => setOpen((v) => !v)}
+            className={cn(
+              "grid size-11 cursor-pointer place-items-center rounded-lg transition-all duration-200 lg:hidden",
+              isDark
+                ? "border border-white/[0.18] text-white hover:bg-white/[0.11]"
+                : "border-navy-200 text-navy-900 hover:bg-navy-50 border bg-white",
+            )}
+            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+          >
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.span
+                key={open ? "close" : "open"}
+                initial={{ rotate: -90, opacity: 0 }}
+                animate={{ rotate: 0, opacity: 1 }}
+                exit={{ rotate: 90, opacity: 0 }}
+                transition={{ duration: 0.18 }}
+                className="flex"
+              >
+                {open ? <X className="size-4" /> : <Menu className="size-4" />}
+              </motion.span>
+            </AnimatePresence>
+          </button>
+        </Container>
+      </header>
+
+      {/* ── Menu mobile — panneau pleine hauteur, entrée par la droite ── */}
+      <AnimatePresence>
+        {open && (
+          <>
+            {/* Fond assombri */}
+            <motion.div
+              key="backdrop"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.25 }}
+              className="bg-navy-950/60 fixed inset-0 z-40 backdrop-blur-sm lg:hidden"
+              onClick={() => setOpen(false)}
+            />
+
+            {/* Panneau */}
+            <motion.div
+              key="panel"
+              id="mobile-menu"
+              initial={{ x: "100%" }}
+              animate={{ x: 0 }}
+              exit={{ x: "100%" }}
+              transition={{ duration: 0.32, ease: [0.32, 0, 0.15, 1] }}
+              className="noise bg-navy-950 fixed inset-y-0 right-0 z-50 flex w-full max-w-[18rem] flex-col px-6 pt-24 pb-10 lg:hidden"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Menu de navigation"
+            >
+              {/* Liens */}
+              <nav className="flex flex-col gap-1">
+                {links.map((l, i) => (
+                  <motion.div
+                    key={l.href}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.08 + i * 0.06, duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                  >
+                    <Link
+                      href={l.href}
+                      onClick={() => setOpen(false)}
+                      className={cn(
+                        "text-lead flex items-center justify-between rounded-2xl px-4 py-3.5 font-medium transition-colors",
+                        pathname === l.href
+                          ? "bg-white/[0.07] text-white"
+                          : "text-white/55 hover:bg-white/[0.04] hover:text-white",
+                      )}
+                    >
+                      {l.label}
+                      {pathname === l.href && (
+                        <span className="bg-signal-400 h-1.5 w-1.5 rounded-full" />
+                      )}
+                    </Link>
+                  </motion.div>
+                ))}
+              </nav>
+
+              {/* Séparateur */}
+              <div className="my-6 h-px bg-white/[0.07]" />
+
+              {/* Bouton d'action */}
+              <motion.div
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.32, duration: 0.35 }}
+              >
+                <Button
+                  href="/contact"
+                  size="lg"
+                  onClick={() => setOpen(false)}
+                  className="w-full justify-between"
+                >
+                  Nous contacter
+                  <ArrowRight className="size-4" />
+                </Button>
+              </motion.div>
+
+              {/* Coordonnées en pied de panneau */}
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 0.42 }}
+                className="mt-auto"
+              >
+                <a
+                  href={mailtoHref}
+                  className="text-body block text-white/55 transition-colors hover:text-white/70"
+                >
+                  {contact.email}
+                </a>
+              </motion.div>
+            </motion.div>
+          </>
+        )}
+      </AnimatePresence>
+    </>
+  );
+}

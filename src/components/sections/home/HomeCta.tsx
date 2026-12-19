@@ -1,0 +1,111 @@
+"use client";
+
+import Image from "next/image";
+import { motion } from "framer-motion";
+import { ArrowRight, Mail } from "lucide-react";
+import Container from "@/components/ui/Container";
+import Button from "@/components/ui/Button";
+import { contact, mailtoHref } from "@/config/site";
+
+const trustedLogos = [
+  { name: "Bouygues Telecom", logo: "/images/BouyguesTelecom.png", w: 120, h: 36 },
+  { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 100, h: 36 },
+  { name: "Orange", logo: "/images/Orange.png", w: 84, h: 36 },
+  { name: "SFR", logo: "/images/SFR.png", w: 52, h: 36 },
+  { name: "Sogetrel", logo: "/images/Sogetrel.png", w: 104, h: 36 },
+];
+
+export default function HomeCta() {
+  return (
+    <section className="noise bg-navy-950 relative overflow-hidden border-t border-white/[0.07] py-36 text-white">
+      <div className="from-signal-600/[0.11] to-navy-800/20 pointer-events-none absolute inset-0 bg-gradient-to-br via-transparent" />
+      <div className="absolute top-0 left-1/2 h-px w-[36rem] -translate-x-1/2 bg-gradient-to-r from-transparent via-white/18 to-transparent" />
+
+      <Container className="relative text-center">
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          className="section-label text-signal-400 mb-8 justify-center"
+        >
+          Passons à l'action
+        </motion.p>
+
+        <motion.h2
+          initial={{ opacity: 0, y: 36 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.08 }}
+          className="text-[2.8rem] leading-[1.05] font-semibold tracking-[-0.042em] text-white md:text-[4.2rem] lg:text-[5.2rem]"
+        >
+          Un projet télécom ?<br />
+          <span className="text-gradient-signal">Parlons-en.</span>
+        </motion.h2>
+
+        <motion.p
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1], delay: 0.18 }}
+          className="text-lead mx-auto mt-7 max-w-md leading-[1.75] text-white/55"
+        >
+          Déploiement, intégration, bureau d'étude, maintenance.
+          <br />
+          Notre équipe répond sous 24h.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.28 }}
+          className="mt-11 flex flex-wrap items-center justify-center gap-3"
+        >
+          <Button href="/contact" size="lg">
+            Démarrer un projet <ArrowRight className="size-4" />
+          </Button>
+
+          <Button href={mailtoHref} variant="secondary" size="lg">
+            <Mail className="size-4" />
+            {contact.email}
+          </Button>
+        </motion.div>
+
+        {/* Trust logos */}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.9, delay: 0.45 }}
+          className="mt-16 flex flex-col items-center gap-6"
+        >
+          <p className="text-eyebrow font-bold tracking-[0.3em] text-white/55 uppercase">
+            Ils nous font confiance
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+            {trustedLogos.map((t, i) => (
+              <motion.div
+                key={t.name}
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.45, delay: 0.5 + i * 0.07 }}
+                className="transition-all duration-300"
+              >
+                <Image
+                  src={t.logo}
+                  alt={t.name}
+                  width={t.w}
+                  height={t.h}
+                  className="h-6 w-auto object-contain opacity-65 transition-opacity duration-300 hover:opacity-100"
+                />
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+      </Container>
+    </section>
+  );
+}
