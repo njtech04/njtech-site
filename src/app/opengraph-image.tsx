@@ -16,7 +16,7 @@ export default async function OgImage() {
       style={{
         width: 1200,
         height: 630,
-        background: "#020816",
+        background: "#0a1220",
         display: "flex",
         flexDirection: "column",
         position: "relative",
@@ -44,7 +44,7 @@ export default async function OgImage() {
           width: 700,
           height: 700,
           borderRadius: "50%",
-          background: "radial-gradient(circle, rgba(3,151,231,0.18) 0%, transparent 65%)",
+          background: "radial-gradient(circle, rgba(232,134,47,0.18) 0%, transparent 65%)",
         }}
       />
 
@@ -57,7 +57,7 @@ export default async function OgImage() {
           width: 600,
           height: 600,
           borderRadius: "50%",
-          background: "radial-gradient(circle, rgba(3,151,231,0.10) 0%, transparent 65%)",
+          background: "radial-gradient(circle, rgba(232,134,47,0.10) 0%, transparent 65%)",
         }}
       />
 
@@ -69,7 +69,7 @@ export default async function OgImage() {
           left: 0,
           right: 0,
           height: 3,
-          background: "linear-gradient(90deg, transparent, #0397e7, transparent)",
+          background: "linear-gradient(90deg, transparent, #e8862f, transparent)",
         }}
       />
 
@@ -102,14 +102,14 @@ export default async function OgImage() {
               marginBottom: 8,
             }}
           >
-            <div style={{ width: 36, height: 2, background: "#0397e7", borderRadius: 2 }} />
+            <div style={{ width: 36, height: 2, background: "#e8862f", borderRadius: 2 }} />
             <span
               style={{
                 fontSize: 13,
                 fontWeight: 700,
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
-                color: "#0397e7",
+                color: "#e8862f",
               }}
             >
               Infrastructures Télécom
@@ -134,7 +134,7 @@ export default async function OgImage() {
               fontWeight: 800,
               lineHeight: 1.0,
               letterSpacing: "-0.03em",
-              background: "linear-gradient(135deg, #38bdf8 0%, #0397e7 50%, #0076c2 100%)",
+              background: "linear-gradient(135deg, #f2a645 0%, #e8862f 50%, #cf6a24 100%)",
               WebkitBackgroundClip: "text",
               color: "transparent",
             }}

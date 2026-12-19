@@ -18,7 +18,7 @@ const links = [
 
 export default function NotFound() {
   return (
-    <main className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#020816] text-white">
+    <main className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#0a1220] text-white">
       {/* Texture de grille */}
 
       {/* Ambient glows */}

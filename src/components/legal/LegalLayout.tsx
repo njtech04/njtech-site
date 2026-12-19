@@ -96,7 +96,7 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
           font-family: var(--font-space-grotesk), system-ui, sans-serif;
           font-size: 1.25rem;
           font-weight: 600;
-          color: #04091a;
+          color: #0d1626;
           letter-spacing: -0.02em;
           margin-top: 2.75rem;
           margin-bottom: 0.9rem;
@@ -113,7 +113,7 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
           font-family: var(--font-space-grotesk), system-ui, sans-serif;
           font-size: 0.98rem;
           font-weight: 600;
-          color: #163182;
+          color: #2c4b72;
           margin-top: 1.6rem;
           margin-bottom: 0.5rem;
           scroll-margin-top: 6rem;
@@ -121,7 +121,7 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
         .legal-prose p {
           font-size: 0.9rem;
           line-height: 1.85;
-          color: #2e3f62;
+          color: #2c4b72;
           margin-bottom: 0.9rem;
         }
         .legal-prose ul, .legal-prose ol {
@@ -132,22 +132,22 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
         .legal-prose li {
           font-size: 0.9rem;
           line-height: 1.78;
-          color: #2e3f62;
+          color: #2c4b72;
           margin-bottom: 0.3rem;
         }
         .legal-prose a {
-          color: #0397e7;
+          color: #e8862f;
           text-decoration: underline;
           text-underline-offset: 3px;
         }
-        .legal-prose a:hover { color: #0076c2; }
+        .legal-prose a:hover { color: #cf6a24; }
         .legal-prose strong {
           font-weight: 600;
-          color: #04091a;
+          color: #0d1626;
         }
         .legal-prose .note {
-          background: #f0f7ff;
-          border-left: 3px solid #0397e7;
+          background: #fff6ec;
+          border-left: 3px solid #e8862f;
           border-radius: 0 8px 8px 0;
           padding: 0.9rem 1.1rem;
           margin: 1.2rem 0;
@@ -172,20 +172,20 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
           margin: 1.2rem 0;
         }
         .legal-prose th {
-          background: #f5f8ff;
+          background: #f4f7fb;
           font-weight: 600;
-          color: #04091a;
+          color: #0d1626;
           text-align: left;
           padding: 0.6rem 0.9rem;
-          border: 1px solid #e0e8f5;
+          border: 1px solid #dbe6f3;
         }
         .legal-prose td {
           padding: 0.55rem 0.9rem;
-          border: 1px solid #e0e8f5;
-          color: #2e3f62;
+          border: 1px solid #dbe6f3;
+          color: #2c4b72;
           vertical-align: top;
         }
-        .legal-prose tr:nth-child(even) td { background: #f9fbff; }
+        .legal-prose tr:nth-child(even) td { background: #f8fafc; }
       `}</style>
     </>
   );

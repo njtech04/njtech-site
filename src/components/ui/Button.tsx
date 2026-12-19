@@ -17,8 +17,8 @@ type Variant = "primary" | "secondary";
 type Size = "sm" | "md" | "lg";
 
 const VARIANTS: Record<Variant, string> = {
-  /** Action principale — aplat bleu signal, reflet au survol. */
-  primary: "btn-shimmer bg-signal-500 text-white hover:bg-signal-600",
+  /** Action principale — aplat orange (couleur du logo), reflet au survol. */
+  primary: "btn-shimmer bg-signal-500 text-navy-950 hover:bg-signal-400",
   /** Action secondaire sur fond sombre — contour seul. */
   secondary: "border border-white/[0.18] text-white/70 hover:border-white/40 hover:text-white",
 };

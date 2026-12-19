@@ -2,34 +2,34 @@
 
 @theme inline {
   --color-background: #ffffff;
-  --color-foreground: #04091a;
+  --color-foreground: #0d1626;
 
-  --color-navy-50: #eef2ff;
-  --color-navy-100: #d8e1f5;
-  --color-navy-200: #adbce8;
-  --color-navy-300: #7290d4;
-  --color-navy-400: #4166b9;
-  --color-navy-500: #2147a0;
-  --color-navy-600: #163182;
-  --color-navy-700: #0e2262;
-  --color-navy-800: #081542;
-  --color-navy-900: #040d2a;
-  --color-navy-950: #020816;
+  --color-navy-50: #eef3fa;
+  --color-navy-100: #dbe6f3;
+  --color-navy-200: #b4cbe6;
+  --color-navy-300: #86a9d3;
+  --color-navy-400: #5a89c0;
+  --color-navy-500: #3c6ca8;
+  --color-navy-600: #2c4b72;
+  --color-navy-700: #223754;
+  --color-navy-800: #18243c;
+  --color-navy-900: #101b2e;
+  --color-navy-950: #0a1220;
   /* Surface sombre élevée — héros, page contact, panneau du chatbot.
      Volontairement un cran plus claire que navy-950 pour détacher ces
      surfaces du fond de section. */
-  --color-surface-raised: #070d18;
+  --color-surface-raised: #0f1928;
 
-  --color-signal-50: #eff8ff;
-  --color-signal-100: #dbeefe;
-  --color-signal-200: #afe0fd;
-  --color-signal-300: #67c8fb;
-  --color-signal-400: #1db0f7;
-  --color-signal-500: #0397e7;
-  --color-signal-600: #0076c2;
-  --color-signal-700: #005f9e;
-  --color-signal-800: #044f82;
-  --color-signal-900: #09426c;
+  --color-signal-50: #fff6ec;
+  --color-signal-100: #feead2;
+  --color-signal-200: #fbd3a3;
+  --color-signal-300: #f7bb6e;
+  --color-signal-400: #f2a645;
+  --color-signal-500: #e8862f;
+  --color-signal-600: #cf6a24;
+  --color-signal-700: #ad5320;
+  --color-signal-800: #8a421d;
+  --color-signal-900: #70371b;
 
   /* Fond des sections claires. Les cartes blanches s'y détachent, au lieu
      de disparaître sur un fond blanc identique. */
@@ -99,14 +99,14 @@ h6 {
 }
 
 .text-gradient-signal {
-  background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 45%, #0284c7 100%);
+  background: linear-gradient(135deg, #f2a645 0%, #e8862f 45%, #cf6a24 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .text-gradient-deep {
-  background: linear-gradient(135deg, #67c8fb 0%, #1db0f7 50%, #0284c7 100%);
+  background: linear-gradient(135deg, #f7bb6e 0%, #f2a645 50%, #cf6a24 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

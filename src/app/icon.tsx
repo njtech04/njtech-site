@@ -15,7 +15,7 @@ export default async function Icon() {
       style={{
         width: 512,
         height: 512,
-        background: "#020816",
+        background: "#0a1220",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",

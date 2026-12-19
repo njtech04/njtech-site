@@ -88,7 +88,7 @@ export default function FranceCoverageMap() {
                     onMouseLeave={() => setHovered(null)}
                     style={{
                       default: {
-                        fill: isHq ? "#FFF7ED" : "#EFF6FF",
+                        fill: isHq ? "#FFF7ED" : "#eef3fa",
                         stroke: isHq ? "#FB923C" : "#BFDBFE",
                         strokeWidth: isHq ? 1.2 : 0.6,
                         outline: "none",
@@ -97,7 +97,7 @@ export default function FranceCoverageMap() {
                       },
                       hover: {
                         fill: isHq ? "#FDBA74" : "#BAE6FD",
-                        stroke: isHq ? "#F97316" : "#0EA5E9",
+                        stroke: isHq ? "#F97316" : "#e8862f",
                         strokeWidth: 1.5,
                         outline: "none",
                         cursor: "pointer",
@@ -116,7 +116,7 @@ export default function FranceCoverageMap() {
         {/* Marqueurs animés */}
         {MARKERS.map((m) => (
           <Marker key={m.label} coordinates={m.coords}>
-            <circle r={10} fill={m.isHq ? "#F97316" : "#0EA5E9"} opacity={0.18}>
+            <circle r={10} fill={m.isHq ? "#F97316" : "#e8862f"} opacity={0.18}>
               <animate
                 attributeName="r"
                 values="6;16;6"
@@ -130,7 +130,7 @@ export default function FranceCoverageMap() {
                 repeatCount="indefinite"
               />
             </circle>
-            <circle r={5} fill={m.isHq ? "#F97316" : "#0EA5E9"} stroke="white" strokeWidth={1.5} />
+            <circle r={5} fill={m.isHq ? "#F97316" : "#e8862f"} stroke="white" strokeWidth={1.5} />
           </Marker>
         ))}
       </ComposableMap>
@@ -142,7 +142,7 @@ export default function FranceCoverageMap() {
           Île-de-France — Siège social
         </span>
         <span className="flex items-center gap-2">
-          <span className="inline-block h-3 w-4 rounded-lg border border-blue-200 bg-[#EFF6FF]" />
+          <span className="inline-block h-3 w-4 rounded-lg border border-blue-200 bg-[#eef3fa]" />
           Couverture nationale
         </span>
       </div>

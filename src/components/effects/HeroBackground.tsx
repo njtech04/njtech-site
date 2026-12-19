@@ -21,7 +21,7 @@ export default function HeroBackground({ interactive = true }: { interactive?: b
   return (
     <div className="absolute inset-0 -z-10 overflow-hidden">
       {/* Base dark layer */}
-      <div className="absolute inset-0 bg-[#020816]" />
+      <div className="absolute inset-0 bg-[#0a1220]" />
 
       {/* Vidéo — desktop uniquement, préchargement différé */}
       {isDesktop && !videoError && (
@@ -58,14 +58,14 @@ export default function HeroBackground({ interactive = true }: { interactive?: b
       <div
         className="absolute -top-60 left-1/3 h-[600px] w-[600px] rounded-full opacity-100 sm:h-[900px] sm:w-[900px]"
         style={{
-          background: "radial-gradient(circle, rgba(14,165,233,0.14) 0%, transparent 65%)",
+          background: "radial-gradient(circle, rgba(232,134,47,0.14) 0%, transparent 65%)",
           animation: "blobA 18s ease-in-out infinite",
         }}
       />
       <div
         className="absolute right-1/4 -bottom-40 h-[450px] w-[450px] rounded-full sm:h-[700px] sm:w-[700px]"
         style={{
-          background: "radial-gradient(circle, rgba(56,189,248,0.09) 0%, transparent 65%)",
+          background: "radial-gradient(circle, rgba(242,166,69,0.09) 0%, transparent 65%)",
           animation: "blobB 22s ease-in-out infinite",
         }}
       />
@@ -76,14 +76,14 @@ export default function HeroBackground({ interactive = true }: { interactive?: b
           <div
             className="absolute top-1/2 -left-60 h-[600px] w-[600px] rounded-full"
             style={{
-              background: "radial-gradient(circle, rgba(79,70,229,0.07) 0%, transparent 65%)",
+              background: "radial-gradient(circle, rgba(60,108,168,0.07) 0%, transparent 65%)",
               animation: "blobC 26s ease-in-out infinite",
             }}
           />
           <div
             className="absolute -top-10 right-1/3 h-[400px] w-[400px] rounded-full"
             style={{
-              background: "radial-gradient(circle, rgba(14,165,233,0.06) 0%, transparent 65%)",
+              background: "radial-gradient(circle, rgba(232,134,47,0.06) 0%, transparent 65%)",
               animation: "blobD 20s ease-in-out infinite reverse",
             }}
           />
@@ -93,12 +93,12 @@ export default function HeroBackground({ interactive = true }: { interactive?: b
             <defs>
               <linearGradient id="streak1" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stopColor="transparent" />
-                <stop offset="50%" stopColor="rgba(56,189,248,0.8)" />
+                <stop offset="50%" stopColor="rgba(242,166,69,0.8)" />
                 <stop offset="100%" stopColor="transparent" />
               </linearGradient>
               <linearGradient id="streak2" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stopColor="transparent" />
-                <stop offset="50%" stopColor="rgba(99,102,241,0.6)" />
+                <stop offset="50%" stopColor="rgba(60,108,168,0.6)" />
                 <stop offset="100%" stopColor="transparent" />
               </linearGradient>
             </defs>
@@ -136,8 +136,8 @@ export default function HeroBackground({ interactive = true }: { interactive?: b
         </>
       )}
 
-      <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#020816] to-transparent" />
-      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#020816]/60 to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#0a1220] to-transparent" />
+      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#0a1220]/60 to-transparent" />
 
       <style>{`
         @keyframes kenBurns {

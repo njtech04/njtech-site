@@ -104,7 +104,7 @@ export default function Services() {
                     sizes="(min-width: 768px) 144px, 100vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-tr from-[#020816]/80 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-tr from-[#0a1220]/80 to-transparent" />
                 </div>
               </div>
             </motion.div>

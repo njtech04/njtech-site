@@ -29,7 +29,7 @@ export default function PageHero({
 
   return (
     <section
-      className="relative overflow-hidden bg-[#020816] pt-44 pb-24 text-white"
+      className="relative overflow-hidden bg-[#0a1220] pt-44 pb-24 text-white"
       onMouseMove={onMouseMove}
       onMouseLeave={onMouseLeave}
     >
@@ -40,7 +40,7 @@ export default function PageHero({
         className="pointer-events-none absolute inset-0 z-0 transition-opacity duration-500"
         style={{
           opacity: spotlight.active ? 1 : 0,
-          background: `radial-gradient(circle 600px at ${spotlight.x}% ${spotlight.y}%, rgba(14,165,233,0.09) 0%, transparent 70%)`,
+          background: `radial-gradient(circle 600px at ${spotlight.x}% ${spotlight.y}%, rgba(232,134,47,0.09) 0%, transparent 70%)`,
         }}
       />
 

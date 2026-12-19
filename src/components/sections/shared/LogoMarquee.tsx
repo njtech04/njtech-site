@@ -23,7 +23,7 @@ export default function LogoMarquee() {
   return (
     <section className="relative overflow-hidden bg-white py-12">
       {/* Transition fade depuis le Hero sombre */}
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-10 h-20 bg-gradient-to-b from-[#020816]/20 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-10 h-20 bg-gradient-to-b from-[#0a1220]/20 to-transparent" />
       {/* Ligne de séparation basse */}
       <div className="via-navy-100/60 absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent to-transparent" />
       {/* Fade edges */}
