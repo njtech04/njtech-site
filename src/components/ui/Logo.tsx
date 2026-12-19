@@ -12,17 +12,12 @@ export default function Logo({
   return (
     <Link href="/" aria-label="NJTECH Solution — Accueil">
       <Image
-        src="/njtech-logo.png"
+        src={dark ? "/njtech-logo-light.png" : "/njtech-logo.png"}
         alt="NJTECH Solution"
-        width={140}
-        height={93}
+        width={356}
+        height={397}
         priority={priority}
-        style={{
-          height: "auto",
-          width: "140px",
-          filter: dark ? "brightness(0) invert(1)" : "none",
-          transition: "filter 0.3s ease",
-        }}
+        style={{ height: "auto", width: "62px" }}
       />
     </Link>
   );

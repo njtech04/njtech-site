@@ -14,14 +14,15 @@ const partnerLogos = [
   { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 100, h: 36 },
   { name: "Orange", logo: "/images/Orange.png", w: 88, h: 36 },
   { name: "SFR", logo: "/images/SFR.png", w: 56, h: 36 },
-  { name: "Sogetrel", logo: "/images/Sogetrel.png", w: 108, h: 36 },
+  { name: "Axians", logo: "/images/Axians.png", w: 434, h: 181 },
+  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
   { name: "Cellnex", logo: "/images/Cellnex.png", w: 96, h: 36 },
   { name: "TDF", logo: "/images/TDF.png", w: 56, h: 36 },
 ];
 
 const trustBadges = [
   { icon: Shield, label: "Travaux en hauteur certifiés" },
-  { icon: Clock, label: "Réactivité 24 / 7" },
+  { icon: Clock, label: "Interventions de nuit et le week-end" },
 ];
 
 export default function Footer() {

@@ -75,11 +75,11 @@ export default function CookieConsent() {
         <div className="flex items-start justify-between gap-3 p-5 pb-4">
           <div className="flex items-center gap-2.5">
             <Image
-              src="/njtech-logo.png"
+              src="/njtech-logo-light.png"
               alt="NJTECH Solution"
-              width={72}
-              height={48}
-              className="h-7 w-auto object-contain brightness-0 invert"
+              width={356}
+              height={397}
+              className="h-8 w-auto object-contain"
             />
             <span className="text-body font-semibold text-white">Gestion des cookies</span>
           </div>

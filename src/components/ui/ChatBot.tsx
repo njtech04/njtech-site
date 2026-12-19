@@ -98,7 +98,7 @@ const nodes: Record<string, Node> = {
 
   partners: {
     message:
-      "NJTECH intervient pour les grands opérateurs et intégrateurs nationaux :\n\nBouygues Telecom\nFree Mobile\nOrange\nSFR\nSogetrel\nCellnex\nTDF",
+      "NJTECH intervient pour les grands opérateurs et intégrateurs nationaux :\n\nBouygues Telecom\nFree Mobile\nOrange\nSFR\nAxians\nSPIE\nCellnex\nTDF",
     suggestions: [
       { label: "Nos services pour ces opérateurs", nextId: "services" },
       { label: "Nous contacter", nextId: "contact" },
@@ -225,11 +225,11 @@ export default function ChatBot() {
         <div className="flex shrink-0 items-center justify-between border-b border-white/[0.07] px-4 py-3.5">
           <div className="flex items-center gap-3">
             <Image
-              src="/njtech-logo.png"
+              src="/njtech-logo-light.png"
               alt="NJTECH"
-              width={72}
-              height={48}
-              className="h-7 w-auto object-contain brightness-0 invert"
+              width={356}
+              height={397}
+              className="h-8 w-auto object-contain"
             />
             <div>
               <div className="text-body font-semibold text-white">Assistant NJTECH</div>

@@ -12,7 +12,8 @@ const trustedLogos = [
   { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 100, h: 36 },
   { name: "Orange", logo: "/images/Orange.png", w: 84, h: 36 },
   { name: "SFR", logo: "/images/SFR.png", w: 52, h: 36 },
-  { name: "Sogetrel", logo: "/images/Sogetrel.png", w: 104, h: 36 },
+  { name: "Axians", logo: "/images/Axians.png", w: 434, h: 181 },
+  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
 ];
 
 export default function HomeCta() {

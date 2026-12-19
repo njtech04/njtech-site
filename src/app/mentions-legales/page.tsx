@@ -107,8 +107,8 @@ export default function MentionsLegalesPage() {
       </p>
       <p>
         Les marques, logos et dénominations sociales des partenaires et opérateurs mentionnés sur ce
-        site (Bouygues Telecom, Free Mobile, Orange, SFR, Sogetrel, Cellnex, TDF, etc.) restent la
-        propriété exclusive de leurs titulaires respectifs.
+        site (Bouygues Telecom, Free Mobile, Orange, SFR, Axians, SPIE, Cellnex, TDF, etc.) restent
+        la propriété exclusive de leurs titulaires respectifs.
       </p>
 
       <h2 id="responsabilite">Limitation de responsabilité</h2>

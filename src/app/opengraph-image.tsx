@@ -8,7 +8,7 @@ export const contentType = "image/png";
 export const alt = "NJTECH Solution — Infrastructures Télécom 4G / 5G";
 
 export default async function OgImage() {
-  const raw = await readFile(join(process.cwd(), "public/images/logo.png"));
+  const raw = await readFile(join(process.cwd(), "public/images/logo-light.png"));
   const logo = `data:image/png;base64,${raw.toString("base64")}`;
 
   return new ImageResponse(

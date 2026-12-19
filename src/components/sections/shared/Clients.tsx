@@ -7,12 +7,12 @@ import SectionHeader from "@/components/ui/SectionHeader";
 
 const partners = [
   {
-    name: "Sogetrel",
-    logo: "/images/Sogetrel.png",
-    logoW: 110,
-    logoH: 36,
-    role: "Intégrateur national",
-    desc: "Déploiement et intégration d'infrastructures télécom sur tout le territoire pour le compte des grands opérateurs mobiles.",
+    name: "Axians",
+    logo: "/images/Axians.png",
+    logoW: 434,
+    logoH: 181,
+    role: "Intégrateur télécom",
+    desc: "Aménagement de sites radio 4G / 5G pour le compte des opérateurs : VIC, travaux, swaps d'antennes, PPSPS et DOE.",
     geo: "Île-de-France · Normandie",
     tag: "Partenaire stratégique",
   },
@@ -39,6 +39,7 @@ const partners = [
 ];
 
 const secondary = [
+  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
   { name: "Orange", logo: "/images/Orange.png", w: 90, h: 32 },
   { name: "SFR", logo: "/images/SFR.png", w: 58, h: 32 },
   { name: "Cellnex", logo: "/images/Cellnex.png", w: 100, h: 32 },

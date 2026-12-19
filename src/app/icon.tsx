@@ -7,7 +7,7 @@ export const size = { width: 512, height: 512 };
 export const contentType = "image/png";
 
 export default async function Icon() {
-  const raw = await readFile(join(process.cwd(), "public/images/logo.png"));
+  const raw = await readFile(join(process.cwd(), "public/images/logo-light.png"));
   const base64 = `data:image/png;base64,${raw.toString("base64")}`;
 
   return new ImageResponse(

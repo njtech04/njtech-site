@@ -9,7 +9,8 @@ const partners = [
   { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 130, h: 48 },
   { name: "Orange", logo: "/images/Orange.png", w: 120, h: 48 },
   { name: "SFR", logo: "/images/SFR.png", w: 80, h: 48 },
-  { name: "Sogetrel", logo: "/images/Sogetrel.png", w: 140, h: 48 },
+  { name: "Axians", logo: "/images/Axians.png", w: 434, h: 181 },
+  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
   { name: "Cellnex", logo: "/images/Cellnex.png", w: 130, h: 48 },
   { name: "TDF", logo: "/images/TDF.png", w: 80, h: 48 },
 ];
