@@ -82,8 +82,10 @@ export default function Coverage() {
                   <Radio className="size-4" />
                 </div>
                 <div>
-                  <div className="text-body-lg text-navy-900 font-semibold">Métropole entière</div>
-                  <div className="text-caption text-navy-600/65">Réactivité 48h sur site</div>
+                  <div className="text-body-lg text-navy-900 font-semibold">IDF · Normandie</div>
+                  <div className="text-caption text-navy-600/65">
+                    Équipes mobiles partout en France
+                  </div>
                 </div>
               </div>
             </div>

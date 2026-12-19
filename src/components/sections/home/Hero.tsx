@@ -16,10 +16,10 @@ const cyclingPhrases = [
 ];
 
 const stats = [
-  { value: "7+", label: "Années d'expertise" },
-  { value: "4G·5G", label: "Réseaux déployés" },
-  { value: "24/7", label: "Disponibilité" },
-  { value: "100%", label: "Couverture nationale" },
+  { value: "5+", label: "Ans d'expérience terrain" },
+  { value: "3", label: "Équipes de monteurs" },
+  { value: "4G·5G", label: "Sites radio" },
+  { value: "100%", label: "Sécurité gérée en interne" },
 ];
 
 /**

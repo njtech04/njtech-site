@@ -118,7 +118,7 @@ const nodes: Record<string, Node> = {
 
   about: {
     message:
-      "**NJTECH Solution** est spécialiste du déploiement, de l'intégration et de la maintenance des infrastructures télécom 4G et 5G en France.\n\nFondée en 2019, l'entreprise intervient pour les grands opérateurs nationaux avec plus de 7 ans d'expertise terrain.",
+      "**NJTECH Solution** est spécialiste du déploiement, de l'intégration et de la maintenance des infrastructures télécom 4G et 5G en France.\n\nCréée en 2021, l'entreprise intervient en sous-traitance clé en main pour les intégrateurs, avec plus de 5 ans d'expérience terrain : 3 équipes de monteurs, 1 étancheur, 1 conducteur de travaux et un bureau d'étude intégré.",
     suggestions: [
       { label: "Nos certifications", nextId: "certifications" },
       { label: "Nos partenaires", nextId: "partners" },
@@ -128,7 +128,7 @@ const nodes: Record<string, Node> = {
   },
   stats: {
     message:
-      "NJTECH en chiffres :\n\n**7+** années d'expertise terrain\n**4G & 5G** réseaux déployés\n**24 / 7** disponibilité\n**100 %** couverture France métropolitaine",
+      "NJTECH en chiffres :\n\n**5 ans +** d'expérience terrain\n**3** équipes de monteurs\n**100 %** sécurité gérée en interne (PPSPS, VIC)\n**IDF · Normandie**, équipes mobiles partout en France",
     suggestions: [
       { label: "Nos services", nextId: "services" },
       { label: "Nous contacter", nextId: "contact" },
@@ -138,7 +138,7 @@ const nodes: Record<string, Node> = {
 
   zone: {
     message:
-      "NJTECH intervient sur l'ensemble de la **France métropolitaine** — milieu urbain dense (Île-de-France, PACA, Grand Est…) comme en zones rurales et blanches nécessitant une couverture réseau.",
+      "NJTECH intervient principalement en **Île-de-France** et en **Normandie**, avec des équipes mobiles capables d'intervenir partout en France. Interventions de nuit et le week-end possibles.",
     suggestions: [
       { label: "Nous contacter pour un projet", nextId: "contact" },
       { label: "Nos services", nextId: "services" },

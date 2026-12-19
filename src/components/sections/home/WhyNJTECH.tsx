@@ -7,43 +7,48 @@ import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 
 const hero = {
   icon: ShieldCheck,
-  value: "0",
-  label: "Accident grave",
-  desc: "Culture sécurité intégrée à chaque intervention — EPI obligatoires, plans de prévention, consignation des installations et formations continues. Aucun compromis sur la sécurité terrain.",
-  kpis: ["EPI certifiés", "Plans de prévention", "Habilitations électriques", "Conduite d'engins"],
+  value: "100%",
+  label: "Sécurité gérée en interne",
+  desc: "PPSPS, VIC et plans de prévention rédigés en interne. Habilitations à jour, EPI et antichutes certifiés, consignation et coupure des émissions avant chaque intervention.",
+  kpis: [
+    "PPSPS & VIC",
+    "Plans de prévention",
+    "Habilitations à jour",
+    "EPI & antichutes certifiés",
+  ],
 };
 
 const featured = [
   {
     icon: Zap,
-    value: "48",
-    unit: "h",
-    label: "Réactivité garantie",
-    desc: "Mobilisation sur tout type de site télécom — intervention confirmée sous 48h sur l'ensemble du territoire.",
+    value: "3",
+    unit: "",
+    label: "Équipes de monteurs",
+    desc: "Trois équipes opérationnelles et un étancheur intégré, suivies par un conducteur de travaux dédié.",
   },
   {
     icon: Users,
-    value: "7",
+    value: "DOE",
     unit: "",
-    label: "Partenaires référencés",
-    desc: "Bouygues Telecom, Free Mobile, Orange, SFR, Sogetrel, Cellnex, TDF — les acteurs majeurs du réseau français.",
+    label: "Clé en main",
+    desc: "Sous-traitance complète pour intégrateurs : de la préparation du chantier jusqu'au DOE, sans rupture.",
   },
   {
     icon: MapPin,
-    value: "13",
+    value: "IDF",
     unit: "",
-    label: "Régions d'intervention",
-    desc: "Présence active dans toutes les régions métropolitaines — zones urbaines, rurales et blanches.",
+    label: "Île-de-France · Normandie",
+    desc: "Nos zones principales, avec des équipes mobiles capables d'intervenir partout en France.",
   },
 ];
 
 const secondary = [
   {
     icon: Clock,
-    value: "7",
+    value: "5",
     unit: "+",
-    label: "Années d'expérience",
-    desc: "Expertise terrain reconnue par les grands opérateurs depuis 2019.",
+    label: "Ans d'expérience terrain",
+    desc: "Toits-terrasses, pylônes, châteaux d'eau : sites neufs comme existants.",
   },
   {
     icon: Radio,
@@ -54,17 +59,17 @@ const secondary = [
   },
   {
     icon: BookOpen,
-    value: "2",
+    value: "1",
     unit: "",
-    label: "Équipes mobiles",
-    desc: "Deux équipes terrain capables d'opérer en simultané.",
+    label: "Bureau d'étude intégré",
+    desc: "Plans DP, DTB, DIM, APS, APD et DOE, photomontages et suivi de conformité.",
   },
   {
     icon: HardHat,
     value: "100",
     unit: "%",
-    label: "Travaux certifiés",
-    desc: "Habilitations électriques, travaux en hauteur, conduite d'engins.",
+    label: "Travail documenté",
+    desc: "Check SRI, recette et DOE complet remis à chaque fin de chantier.",
   },
 ];
 

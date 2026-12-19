@@ -38,14 +38,8 @@ const MARKERS = [
     isHq: true,
   },
   {
-    coords: [4.835, 45.764] as [number, number],
-    label: "Lyon",
-    sub: "Zone d'intervention",
-    isHq: false,
-  },
-  {
-    coords: [5.369, 43.297] as [number, number],
-    label: "Marseille",
+    coords: [1.099, 49.443] as [number, number],
+    label: "Normandie",
     sub: "Zone d'intervention",
     isHq: false,
   },

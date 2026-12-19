@@ -10,7 +10,7 @@ import HomeCta from "@/components/sections/home/HomeCta";
 export const metadata: Metadata = {
   title: "À propos",
   description:
-    "Découvrez NJTECH Solution : 7 ans d'expertise terrain, 2 équipes mobiles, un bureau d'étude dédié. Partenaire de Bouygues Telecom, Free Mobile et Sogetrel.",
+    "Découvrez NJTECH Solution : plus de 5 ans d'expérience terrain, 3 équipes de monteurs, un étancheur et un bureau d'étude intégré. Sous-traitance clé en main pour intégrateurs.",
 };
 
 export default function AboutPage() {
@@ -19,7 +19,7 @@ export default function AboutPage() {
       <PageHero
         label="À propos"
         title="Un acteur de terrain au service de la connectivité."
-        description="Depuis plus de 7 ans, NJTECH accompagne opérateurs et intégrateurs dans le déploiement, l'intégration et la maintenance des infrastructures télécom françaises."
+        description="Avec plus de 5 ans d'expérience terrain, NJTECH accompagne opérateurs et intégrateurs dans le déploiement, l'intégration et la maintenance des infrastructures télécom françaises."
       />
       <About />
       <Methodology />

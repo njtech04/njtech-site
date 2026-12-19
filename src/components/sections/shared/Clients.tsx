@@ -13,7 +13,7 @@ const partners = [
     logoH: 36,
     role: "Intégrateur national",
     desc: "Déploiement et intégration d'infrastructures télécom sur tout le territoire pour le compte des grands opérateurs mobiles.",
-    geo: "Île-de-France · Grand Est · Normandie",
+    geo: "Île-de-France · Normandie",
     tag: "Partenaire stratégique",
   },
   {
@@ -23,7 +23,7 @@ const partners = [
     logoH: 36,
     role: "Opérateur mobile",
     desc: "Installation, calage et mise en service d'antennes 4G / 5G sur sites neufs et existants, en zones urbaines et péri-urbaines.",
-    geo: "Paris · IDF · Hauts-de-France",
+    geo: "Paris · Île-de-France",
     tag: "Sites 4G / 5G",
   },
   {
@@ -33,7 +33,7 @@ const partners = [
     logoH: 36,
     role: "Opérateur mobile",
     desc: "Aménagement de sites radio, maintenance préventive et corrective sur pylônes et toits terrasses en région Sud et Ouest.",
-    geo: "PACA · Occitanie · Auvergne-Rhône-Alpes",
+    geo: "Île-de-France · Normandie",
     tag: "Maintenance & déploiement",
   },
 ];

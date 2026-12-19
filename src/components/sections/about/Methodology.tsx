@@ -23,7 +23,7 @@ const steps = [
     n: "03",
     icon: FileCheck2,
     title: "Intervention terrain",
-    text: "2 équipes mobiles, coordination bureau d'étude, sécurité maximale.",
+    text: "3 équipes de monteurs, un étancheur, coordination bureau d'étude, sécurité gérée en interne.",
   },
   {
     n: "04",

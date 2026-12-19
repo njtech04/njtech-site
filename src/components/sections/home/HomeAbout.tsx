@@ -9,29 +9,29 @@ const pillars = [
   "Rigueur opérationnelle reconnue par les opérateurs",
   "Bureau d'études interne intégré",
   "Certifications travaux en hauteur & électriques",
-  "Réactivité terrain — interventions sous 48h",
+  "Interventions de nuit et le week-end possibles",
 ];
 
 const milestones = [
   {
-    year: "2019",
-    label: "Fondation",
-    desc: "Création en Île-de-France — premier chantier télécom livré dans les délais.",
-  },
-  {
     year: "2021",
-    label: "Référencement opérateurs",
-    desc: "Partenariat Bouygues Telecom & Sogetrel officialisé.",
+    label: "Création",
+    desc: "Création de la société NJTECH (SAS) en Île-de-France.",
   },
   {
-    year: "2023",
-    label: "Déploiements 5G",
-    desc: "Interventions 5G actives sur plusieurs régions simultanément.",
+    year: "4G/5G",
+    label: "Sites radio",
+    desc: "Sites neufs et existants, swaps d'antennes, ajouts de secteurs pour les intégrateurs.",
   },
   {
-    year: "2024",
-    label: "Capacité doublée",
-    desc: "Deuxième équipe terrain — deux chantiers en parallèle.",
+    year: "BE",
+    label: "Bureau d'étude",
+    desc: "Plans, photomontages, PPSPS, VIC et DOE préparés en interne.",
+  },
+  {
+    year: "×3",
+    label: "Équipes de monteurs",
+    desc: "Trois équipes, un étancheur et un conducteur de travaux.",
   },
 ];
 
