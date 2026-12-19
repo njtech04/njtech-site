@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[13030,["/_next/static/chunks/3vy4ttox4e5uz.js","/_next/static/chunks/3kablt7p0jo2x.js","/_next/static/chunks/128bcqjhsm_nl.js","/_next/static/chunks/0rn0oak_0wh99.js","/_next/static/chunks/3i5cljpn4nnty.js","/_next/static/chunks/39mopyccxhy19.js","/_next/static/chunks/3cbhixhptquam.js"],"default"]
+3:I[84682,["/_next/static/chunks/3vy4ttox4e5uz.js","/_next/static/chunks/3kablt7p0jo2x.js","/_next/static/chunks/128bcqjhsm_nl.js","/_next/static/chunks/0rn0oak_0wh99.js","/_next/static/chunks/3i5cljpn4nnty.js","/_next/static/chunks/39mopyccxhy19.js","/_next/static/chunks/3cbhixhptquam.js"],"default"]
+4:I[97367,["/_next/static/chunks/32gpxrlttk1md.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/32gpxrlttk1md.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/32gpxrlttk1md.js"],"MetadataBoundary"]
+b:I[27201,["/_next/static/chunks/32gpxrlttk1md.js"],"IconMark"]
+d:I[39756,["/_next/static/chunks/32gpxrlttk1md.js"],"default"]
+e:I[37457,["/_next/static/chunks/32gpxrlttk1md.js"],"default"]
+8:X
+10:X
+10:C
+0:{"buildId":"1HPPzCaHYb5a7KOm3eXhI","data":[{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","$L3",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/39mopyccxhy19.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3cbhixhptquam.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact — NJTECH Solution"}],["$","meta","1",{"name":"description","content":"Contactez NJTECH Solution pour votre projet télécom. Déploiement 4G/5G, bureau d'étude, maintenance. Réponse sous 24h."}],["$","meta","2",{"name":"author","content":"NJTECH Solution"}],["$","meta","3",{"name":"keywords","content":"NJTECH,Infrastructures télécom,Déploiement 5G,Antennes,Faisceaux hertziens,Sites radio,Bouygues Telecom,Free Mobile,Sogetrel,Eaubonne"}],["$","meta","4",{"property":"og:title","content":"NJTECH Solution — Infrastructures Télécom 4G / 5G"}],["$","meta","5",{"property":"og:description","content":"Spécialiste des réseaux mobiles. Déploiement, intégration et maintenance d'infrastructures télécom 4G/5G."}],["$","meta","6",{"property":"og:url","content":"https://njtech.fr/"}],["$","meta","7",{"property":"og:site_name","content":"NJTECH Solution"}],["$","meta","8",{"property":"og:locale","content":"fr_FR"}],["$","meta","9",{"property":"og:image","content":"https://njtech.fr/opengraph-image"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"NJTECH Solution — Infrastructures Télécom 4G / 5G"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"NJTECH Solution — Infrastructures Télécom 4G / 5G"}],["$","meta","16",{"name":"twitter:description","content":"Spécialiste des réseaux mobiles. Déploiement, intégration et maintenance d'infrastructures télécom 4G/5G."}],["$","meta","17",{"name":"twitter:image","content":"https://njtech.fr/opengraph-image"}],["$","link","18",{"rel":"icon","href":"/favicon.ico?favicon.3b8fjvhlhesri.ico","sizes":"194x220","type":"image/x-icon"}],["$","link","19",{"rel":"icon","href":"/icon?7567bf043d80cd4c","type":"image/png","sizes":"512x512"}],["$","$Lb","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@c","staleTime":"$8","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}]}]]}],"isPartial":"$@f","staleTime":"$8","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@11","rootVaryParams":null,"needsRuntimeRequest":"$@12"}
+6:null
+12:true
+8:300
+8:C
+11:0
+c:"$undefined"
+f:"$undefined"
+7:"$undefined"

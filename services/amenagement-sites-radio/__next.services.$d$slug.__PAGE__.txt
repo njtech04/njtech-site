@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:I[82291,["/_next/static/chunks/3vy4ttox4e5uz.js","/_next/static/chunks/3kablt7p0jo2x.js","/_next/static/chunks/128bcqjhsm_nl.js","/_next/static/chunks/0rn0oak_0wh99.js","/_next/static/chunks/3i5cljpn4nnty.js","/_next/static/chunks/1hmw5tz4gginj.js"],"default"]
+3:I[78127,["/_next/static/chunks/3vy4ttox4e5uz.js","/_next/static/chunks/3kablt7p0jo2x.js","/_next/static/chunks/128bcqjhsm_nl.js","/_next/static/chunks/0rn0oak_0wh99.js","/_next/static/chunks/3i5cljpn4nnty.js","/_next/static/chunks/1hmw5tz4gginj.js"],"default"]
+4:I[4195,["/_next/static/chunks/3vy4ttox4e5uz.js","/_next/static/chunks/3kablt7p0jo2x.js","/_next/static/chunks/128bcqjhsm_nl.js","/_next/static/chunks/0rn0oak_0wh99.js","/_next/static/chunks/3i5cljpn4nnty.js","/_next/static/chunks/1hmw5tz4gginj.js"],"default"]
+5:I[97367,["/_next/static/chunks/32gpxrlttk1md.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+a:I[97367,["/_next/static/chunks/32gpxrlttk1md.js"],"ViewportBoundary"]
+b:I[97367,["/_next/static/chunks/32gpxrlttk1md.js"],"MetadataBoundary"]
+9:X
+19:X
+19:C
+0:{"buildId":"1HPPzCaHYb5a7KOm3eXhI","data":[{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{"label":"Aménagement de sites radio","title":"Du génie civil à la mise en service.","description":"Sites neufs ou existants — pylônes, toits terrasses, milieu urbain et rural. NJTECH coordonne l'ensemble du chantier jusqu'à la réception."}],["$","$L3",null,{"service":{"n":"01","slug":"amenagement-sites-radio","icon":"pylone","title":"Aménagement de sites radio","hero":{"label":"Aménagement de sites radio","title":"Du génie civil à la mise en service.","description":"Sites neufs ou existants — pylônes, toits terrasses, milieu urbain et rural. NJTECH coordonne l'ensemble du chantier jusqu'à la réception."},"seo":{"title":"Aménagement de sites radio 4G / 5G","description":"NJTECH aménage vos sites radio 4G et 5G en France — pylônes, toits terrasses, génie civil télécom. Coordination complète, mise en conformité. Partenaire Bouygues Telecom, Free Mobile, Orange, SFR.","keywords":["aménagement sites radio","génie civil télécom","pylône 5G","toit terrasse antenne","déploiement 4G France"]},"text":"Nous prenons en charge l'aménagement complet de sites neufs ou existants — toits terrasses, pylônes et infrastructures en milieu urbain et rural. De la préparation du génie civil à l'installation des équipements actifs, nos équipes garantissent un site opérationnel dans les délais.","teaser":"Sites neufs ou existants — toits terrasses, pylônes, infrastructures en milieu urbain et rural. Coordination complète des travaux de génie civil et d'installation.","points":["Génie civil et fondations","Toits terrasses & sites monopole","Préparation des ancrages et supports","Mise en conformité des sites existants"],"image":"/images/rural-tower.webp"}}],["$","$L4",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/1hmw5tz4gginj.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":"$@8","staleTime":"$9","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$La",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Aménagement de sites radio 4G / 5G — NJTECH Solution"}],["$","meta","1",{"name":"description","content":"NJTECH aménage vos sites radio 4G et 5G en France — pylônes, toits terrasses, génie civil télécom. Coordination complète, mise en conformité. Partenaire Bouygues Telecom, Free Mobile, Orange, SFR."}],["$","meta","2",{"name":"author","content":"NJTECH Solution"}],["$","meta","3",{"name":"keywords","content":"aménagement sites radio,génie civil télécom,pylône 5G,toit terrasse antenne,déploiement 4G France"}],["$","link","4",{"rel":"canonical","href":"https://njtech.fr/services/amenagement-sites-radio/"}],["$","meta","5",{"property":"og:title","content":"Aménagement de sites radio 4G / 5G"}],["$","meta","6",{"property":"og:description","content":"NJTECH aménage vos sites radio 4G et 5G en France — pylônes, toits terrasses, génie civil télécom. Coordination complète, mise en conformité. Partenaire Bouygues Telecom, Free Mobile, Orange, SFR."}],["$","meta","7",{"property":"og:url","content":"https://njtech.fr/services/amenagement-sites-radio/"}],["$","meta","8",{"property":"og:site_name","content":"NJTECH Solution"}],["$","meta","9",{"property":"og:locale","content":"fr_FR"}],["$","meta","10",{"property":"og:image","content":"https://njtech.fr/opengraph-image"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"Aménagement de sites radio 4G / 5G"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],"$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14"]}]}]}],"$L15"]}],"isPartial":"$@16","staleTime":"$9","varyParams":null},{"rsc":"$L17","isPartial":"$@18","staleTime":"$9","varyParams":"$19"},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$9","varyParams":"$19"}],"isUpgradeableISRFallback":false,"a":"$@1c","rootVaryParams":null,"needsRuntimeRequest":"$@1d"}
+1e:I[27201,["/_next/static/chunks/32gpxrlttk1md.js"],"IconMark"]
+1f:I[39756,["/_next/static/chunks/32gpxrlttk1md.js"],"default"]
+20:I[37457,["/_next/static/chunks/32gpxrlttk1md.js"],"default"]
+7:null
+c:["$","meta","16",{"name":"twitter:title","content":"Aménagement de sites radio 4G / 5G"}]
+d:["$","meta","17",{"name":"twitter:description","content":"NJTECH aménage vos sites radio 4G et 5G en France — pylônes, toits terrasses, génie civil télécom. Coordination complète, mise en conformité. Partenaire Bouygues Telecom, Free Mobile, Orange, SFR."}]
+e:["$","meta","18",{"name":"twitter:image","content":"https://njtech.fr/opengraph-image"}]
+f:["$","meta","19",{"name":"twitter:image:alt","content":"Aménagement de sites radio 4G / 5G"}]
+10:["$","meta","20",{"name":"twitter:image:width","content":"1200"}]
+11:["$","meta","21",{"name":"twitter:image:height","content":"630"}]
+12:["$","link","22",{"rel":"icon","href":"/favicon.ico?favicon.3b8fjvhlhesri.ico","sizes":"194x220","type":"image/x-icon"}]
+13:["$","link","23",{"rel":"icon","href":"/icon?7567bf043d80cd4c","type":"image/png","sizes":"512x512"}]
+14:["$","$L1e","24",{}]
+15:["$","meta",null,{"name":"next-size-adjust","content":""}]
+17:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+1d:true
+9:300
+9:C
+1c:0
+16:"$undefined"
+18:"$undefined"
+1b:"$undefined"
+8:"$undefined"
