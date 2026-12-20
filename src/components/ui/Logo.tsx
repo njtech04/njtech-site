@@ -12,7 +12,7 @@ export default function Logo({
   return (
     <Link href="/" aria-label="NJTECH Solution — Accueil">
       <Image
-        src={dark ? "/njtech-logo-light.png" : "/njtech-logo.png"}
+        src={dark ? "/brand/njtech-logo-light-v2.png" : "/brand/njtech-logo-v2.png"}
         alt="NJTECH Solution"
         width={356}
         height={397}

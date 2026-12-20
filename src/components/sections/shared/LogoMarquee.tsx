@@ -9,8 +9,6 @@ const partners = [
   { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 130, h: 48 },
   { name: "Orange", logo: "/images/Orange.png", w: 120, h: 48 },
   { name: "SFR", logo: "/images/SFR.png", w: 80, h: 48 },
-  { name: "Axians", logo: "/images/Axians.png", w: 434, h: 181 },
-  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
   { name: "Cellnex", logo: "/images/Cellnex.png", w: 130, h: 48 },
   { name: "TDF", logo: "/images/TDF.png", w: 80, h: 48 },
 ];
@@ -32,7 +30,7 @@ export default function LogoMarquee() {
 
       <Container>
         <p className="text-eyebrow text-navy-900/60 mb-8 text-center font-bold tracking-[0.32em] uppercase">
-          Opérateurs &amp; intégrateurs partenaires
+          Nous intervenons sur les réseaux de
         </p>
       </Container>
 

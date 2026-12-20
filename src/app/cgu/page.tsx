@@ -155,7 +155,8 @@ export default function CguPage() {
       <p>
         En cas de litige relatif à l'interprétation ou à l'exécution des présentes CGU, les parties
         s'efforceront de le résoudre à l'amiable. À défaut d'accord amiable, tout litige sera soumis
-        aux tribunaux compétents de <strong>[À COMPLÉTER — ex. Bobigny]</strong>, nonobstant
+        aux tribunaux compétents de{" "}
+        <strong>du ressort du siège social de NJTECH (Val-d&apos;Oise)</strong>, nonobstant
         pluralité de défendeurs ou appel en garantie.
       </p>
     </LegalLayout>

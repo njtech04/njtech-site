@@ -14,10 +14,13 @@ const partnerLogos = [
   { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 100, h: 36 },
   { name: "Orange", logo: "/images/Orange.png", w: 88, h: 36 },
   { name: "SFR", logo: "/images/SFR.png", w: 56, h: 36 },
-  { name: "Axians", logo: "/images/Axians.png", w: 434, h: 181 },
-  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
   { name: "Cellnex", logo: "/images/Cellnex.png", w: 96, h: 36 },
   { name: "TDF", logo: "/images/TDF.png", w: 56, h: 36 },
+];
+
+const clientLogos = [
+  { name: "Axians", logo: "/images/Axians.png", w: 434, h: 181 },
+  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
 ];
 
 const trustBadges = [
@@ -171,7 +174,22 @@ export default function Footer() {
 
         <div className="border-t border-white/[0.07] py-8">
           <p className="text-eyebrow mb-6 font-bold tracking-[0.28em] text-white/55 uppercase">
-            Opérateurs &amp; intégrateurs partenaires
+            Intégrateurs donneurs d&apos;ordre
+          </p>
+          <div className="mb-10 flex flex-wrap items-center gap-x-9 gap-y-4">
+            {clientLogos.map((p) => (
+              <Image
+                key={p.name}
+                src={p.logo}
+                alt={p.name}
+                width={p.w}
+                height={p.h}
+                className="h-7 w-auto object-contain opacity-60"
+              />
+            ))}
+          </div>
+          <p className="text-eyebrow mb-6 font-bold tracking-[0.28em] text-white/55 uppercase">
+            Interventions sur les réseaux de
           </p>
           <div className="flex flex-wrap items-center gap-x-9 gap-y-4">
             {partnerLogos.map((p) => (

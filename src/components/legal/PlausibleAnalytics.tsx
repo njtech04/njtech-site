@@ -25,6 +25,9 @@ const PLAUSIBLE_DOMAIN = new URL(siteConfig.url).hostname;
 export default function PlausibleAnalytics() {
   const { consent, mounted } = useConsent();
 
+  /* Désactivé tant qu'aucun compte Plausible n'est ouvert (NEXT_PUBLIC_PLAUSIBLE=1 pour l'activer) */
+  if (process.env.NEXT_PUBLIC_PLAUSIBLE !== "1") return null;
+
   /* Ne rien charger côté serveur ni avant que le consentement soit lu */
   if (!mounted || !consent.analytics) return null;
 

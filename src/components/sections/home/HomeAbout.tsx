@@ -29,9 +29,9 @@ const milestones = [
     desc: "Plans, photomontages, PPSPS, VIC et DOE préparés en interne.",
   },
   {
-    year: "×3",
+    year: "Terrain",
     label: "Équipes de monteurs",
-    desc: "Trois équipes, un étancheur et un conducteur de travaux.",
+    desc: "Des équipes de monteurs, un étancheur et un conducteur de travaux.",
   },
 ];
 

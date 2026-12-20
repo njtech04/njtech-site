@@ -1,12 +1,15 @@
 import { CheckCircle2, AlertCircle, RotateCcw } from "lucide-react";
 
+import { contact, mailtoHref } from "@/config/site";
+
 interface Props {
   status: "success" | "error";
   onReset: () => void;
   dark?: boolean;
+  error?: string | null;
 }
 
-export default function FormFeedback({ status, onReset, dark = true }: Props) {
+export default function FormFeedback({ status, onReset, dark = true, error }: Props) {
   if (status === "success") {
     return (
       <div
@@ -52,8 +55,14 @@ export default function FormFeedback({ status, onReset, dark = true }: Props) {
           Une erreur est survenue
         </p>
         <p className={`text-body mt-1.5 ${dark ? "text-white/55" : "text-navy-600/65"}`}>
-          Veuillez réessayer ou nous écrire directement par e-mail.
+          {error ?? "Le message n'a pas pu partir. Veuillez réessayer ou nous écrire directement :"}
         </p>
+        <a
+          href={mailtoHref}
+          className="text-body text-signal-400 hover:text-signal-300 mt-2 inline-block font-semibold underline underline-offset-4"
+        >
+          {contact.email}
+        </a>
       </div>
       <button
         onClick={onReset}

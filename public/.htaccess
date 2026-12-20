@@ -1,6 +1,13 @@
 # NJTECH Solution — njtech.fr (export statique Next.js sur hébergement OVH)
 
 Options -Indexes
+
+# Le script du formulaire n'accepte que les envois (POST)
+<Files "contact.php">
+  <LimitExcept POST>
+    Require all denied
+  </LimitExcept>
+</Files>
 DirectorySlash On
 ErrorDocument 404 /404.html
 
@@ -18,7 +25,7 @@ ErrorDocument 404 /404.html
 </IfModule>
 
 <IfModule mod_headers.c>
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://api.web3forms.com https://plausible.io; frame-src https://www.google.com https://maps.google.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://plausible.io; frame-src https://www.google.com https://maps.google.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
   Header always set X-Frame-Options "DENY"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
@@ -26,7 +33,7 @@ ErrorDocument 404 /404.html
   Header always set Strict-Transport-Security "max-age=31536000"
 
   <FilesMatch "\.(webp|png|jpg|jpeg|svg|ico|mp4|woff2|geojson)$">
-    Header set Cache-Control "public, max-age=2592000"
+    Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
   <If "%{REQUEST_URI} =~ m#^/_next/static/#">
     Header set Cache-Control "public, max-age=31536000, immutable"

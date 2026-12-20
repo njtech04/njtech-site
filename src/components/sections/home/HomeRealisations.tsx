@@ -9,50 +9,50 @@ import SectionHeader from "@/components/ui/SectionHeader";
 
 const items = [
   {
-    image: "/images/install-5g.webp",
-    tag: "5G — Urbain",
-    title: "Pylône 5G en milieu dense",
-    subtitle: "Calage faisceaux + intégration baseband",
+    image: "/images/chantiers/toit-paris-swap.webp",
+    tag: "Toit-terrasse — Paris",
+    title: "Swap d'antennes 4G / 5G",
+    subtitle: "Antennes, RRU et câblage sur toiture parisienne",
     colSpan: "sm:col-span-2",
     rowSpan: "",
   },
   {
-    image: "/images/technician-climbing.webp",
-    tag: "Antennes",
-    title: "Intervention en hauteur",
-    subtitle: "Travaux sur pylône — EPI complets",
+    image: "/images/chantiers/pylone-nacelle.webp",
+    tag: "Pylône",
+    title: "Ajout de secteurs sur pylône",
+    subtitle: "Pose d'antennes et RRU en nacelle",
     colSpan: "",
     rowSpan: "sm:row-span-2",
   },
   {
-    image: "/images/team-njtech.webp",
-    tag: "Équipe terrain",
-    title: "Coordination chantier",
-    subtitle: "Deux équipes mobiles + supervision",
+    image: "/images/chantiers/chateau-eau.webp",
+    tag: "Château d'eau",
+    title: "Site radio sur château d'eau",
+    subtitle: "Travaux en hauteur, chemins de câbles",
     colSpan: "",
     rowSpan: "",
   },
   {
-    image: "/images/bts-cabinet.webp",
-    tag: "BTS",
-    title: "Armoire technique",
-    subtitle: "Chemin de câbles, intégration baie",
+    image: "/images/chantiers/armoire-nuit.webp",
+    tag: "Intervention de nuit",
+    title: "Armoire outdoor",
+    subtitle: "Raccordements et mise en service",
     colSpan: "",
     rowSpan: "",
   },
   {
-    image: "/images/rural-tower.webp",
-    tag: "Zone rurale",
-    title: "Couverture zone blanche",
-    subtitle: "Déploiement et mise en service",
+    image: "/images/chantiers/supports-antennes-1.webp",
+    tag: "Site neuf",
+    title: "Supports d'antennes en terrasse",
+    subtitle: "Mâts lestés et échelles d'accès",
     colSpan: "",
     rowSpan: "",
   },
   {
-    image: "/images/hero-tower-sunset.webp",
-    tag: "Infrastructure",
-    title: "Site finalisé & réceptionné",
-    subtitle: "Conformité validée, mise en exploitation",
+    image: "/images/chantiers/plateforme-terrasse.webp",
+    tag: "Terrasse technique",
+    title: "Plateforme et masquage",
+    subtitle: "Supports, RRU et chemins de câbles",
     colSpan: "sm:col-span-2",
     rowSpan: "",
   },
@@ -71,12 +71,10 @@ export default function Realisations() {
             label="Réalisations"
             title={
               <>
-                Des infrastructures <span className="text-gradient-signal">livrées</span>
-                <br />
-                sur tout le territoire.
+                Nos chantiers, <span className="text-gradient-signal">sur le terrain</span>.
               </>
             }
-            description="Quelques exemples concrets d'interventions sur des sites télécom 4G et 5G — urbains, ruraux et stratégiques."
+            description="Photos de nos chantiers : toits-terrasses parisiens, pylônes, châteaux d'eau et sites neufs en Île-de-France et en Normandie."
           />
           <Link
             href="/realisations"

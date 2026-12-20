@@ -8,10 +8,6 @@ import Button from "@/components/ui/Button";
 import { contact, mailtoHref } from "@/config/site";
 
 const trustedLogos = [
-  { name: "Bouygues Telecom", logo: "/images/BouyguesTelecom.png", w: 120, h: 36 },
-  { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 100, h: 36 },
-  { name: "Orange", logo: "/images/Orange.png", w: 84, h: 36 },
-  { name: "SFR", logo: "/images/SFR.png", w: 52, h: 36 },
   { name: "Axians", logo: "/images/Axians.png", w: 434, h: 181 },
   { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
 ];
@@ -82,7 +78,7 @@ export default function HomeCta() {
           className="mt-16 flex flex-col items-center gap-6"
         >
           <p className="text-eyebrow font-bold tracking-[0.3em] text-white/55 uppercase">
-            Ils nous font confiance
+            Ils nous confient leurs chantiers
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-4">

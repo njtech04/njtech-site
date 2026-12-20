@@ -29,7 +29,7 @@ const domains = [
 ];
 
 export default function ContactPage() {
-  const { status, submit, reset } = useContactForm();
+  const { status, error, submit, reset } = useContactForm();
 
   const [spotlight, setSpotlight] = useState({ x: 50, y: 50, active: false });
   const onMouseMove = useCallback((e: React.MouseEvent<HTMLElement>) => {
@@ -147,7 +147,7 @@ export default function ContactPage() {
 
               {status === "success" || status === "error" ? (
                 <div className="mt-10">
-                  <FormFeedback status={status} onReset={reset} dark />
+                  <FormFeedback status={status} error={error} onReset={reset} dark />
                 </div>
               ) : (
                 <form onSubmit={submit} className="mt-10">

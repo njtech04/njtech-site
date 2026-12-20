@@ -21,10 +21,10 @@ const hero = {
 const featured = [
   {
     icon: Zap,
-    value: "3",
+    value: "Nuit & WE",
     unit: "",
-    label: "Équipes de monteurs",
-    desc: "Trois équipes opérationnelles et un étancheur intégré, suivies par un conducteur de travaux dédié.",
+    label: "Interventions possibles",
+    desc: "Des équipes de monteurs et un étancheur intégré, suivis par un conducteur de travaux dédié.",
   },
   {
     icon: Users,

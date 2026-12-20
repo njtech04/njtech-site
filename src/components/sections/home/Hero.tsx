@@ -17,7 +17,7 @@ const cyclingPhrases = [
 
 const stats = [
   { value: "5+", label: "Ans d'expérience terrain" },
-  { value: "3", label: "Équipes de monteurs" },
+  { value: "IDF", label: "Île-de-France · Normandie" },
   { value: "4G·5G", label: "Sites radio" },
   { value: "100%", label: "Sécurité gérée en interne" },
 ];
@@ -147,9 +147,8 @@ export default function Hero() {
 
             {/* Description */}
             <p className="text-lead max-w-[50ch] leading-[1.78] text-white/55">
-              Déploiement, intégration et maintenance d'infrastructures télécom 4G et 5G pour les
-              grands opérateurs nationaux — Bouygues Telecom, Free Mobile, Orange, SFR — partout en
-              France.
+              Aménagement de sites radio 4G et 5G, de la préparation du chantier jusqu'au DOE, pour
+              les intégrateurs qui déploient les réseaux des opérateurs nationaux.
             </p>
 
             {/* Boutons d'action */}

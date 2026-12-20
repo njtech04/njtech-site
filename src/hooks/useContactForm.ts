@@ -4,8 +4,13 @@ import { useState } from "react";
 
 export type FormStatus = "idle" | "loading" | "success" | "error";
 
+/**
+ * Envoi du formulaire de contact vers /contact.php, script hébergé sur OVH
+ * (aucun service tiers ni clé d'API). Le script envoie le message à contact@njtech.fr.
+ */
 export function useContactForm() {
   const [status, setStatus] = useState<FormStatus>("idle");
+  const [error, setError] = useState<string | null>(null);
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -13,49 +18,20 @@ export function useContactForm() {
     const data = new FormData(form);
 
     setStatus("loading");
+    setError(null);
 
     try {
-      const res = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          /* Clé API Web3Forms — à définir dans .env.local
-             NEXT_PUBLIC_WEB3FORMS_KEY=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-             Obtenir gratuitement sur https://web3forms.com              */
-          access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "",
+      const res = await fetch("/contact.php", { method: "POST", body: data });
+      const json = (await res.json().catch(() => null)) as {
+        success?: boolean;
+        error?: string;
+      } | null;
 
-          /* Objet de l'email reçu */
-          subject: `Nouveau contact NJTECH — ${data.get("name")} · ${data.get("company")}`,
-          from_name: "Site NJTECH Solution",
-
-          /* Honeypot anti-spam — Web3Forms rejette si rempli */
-          botcheck: data.get("botcheck") ?? "",
-
-          /*
-           * "email" en minuscule = champ reconnu par Web3Forms pour :
-           *   1. Définir le Reply-To de la notification (répondre directement au visiteur)
-           *   2. Envoyer un email de confirmation automatique au visiteur
-           *      → activer dans le dashboard Web3Forms :
-           *        web3forms.com/dashboard → votre clé → "Auto Response" → ON
-           *        Personnaliser l'objet et le message de confirmation là-bas.
-           */
-          email: data.get("email"),
-          replyto: data.get("email"),
-
-          /* Champs affichés dans la notification reçue */
-          Nom: data.get("name"),
-          Entreprise: data.get("company"),
-          Téléphone: data.get("phone"),
-          "Type d'intervention": data.get("type"),
-          Message: data.get("message"),
-        }),
-      });
-
-      const json = await res.json();
-      if (json.success) {
+      if (res.ok && json?.success) {
         setStatus("success");
         form.reset();
       } else {
+        setError(json?.error ?? null);
         setStatus("error");
       }
     } catch {
@@ -63,7 +39,10 @@ export function useContactForm() {
     }
   }
 
-  const reset = () => setStatus("idle");
+  const reset = () => {
+    setStatus("idle");
+    setError(null);
+  };
 
-  return { status, submit, reset };
+  return { status, error, submit, reset };
 }

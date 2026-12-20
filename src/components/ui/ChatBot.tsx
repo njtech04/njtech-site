@@ -98,7 +98,7 @@ const nodes: Record<string, Node> = {
 
   partners: {
     message:
-      "NJTECH intervient pour les grands opérateurs et intégrateurs nationaux :\n\nBouygues Telecom\nFree Mobile\nOrange\nSFR\nAxians\nSPIE\nCellnex\nTDF",
+      "NJTECH travaille en sous-traitance pour les intégrateurs :\n\n**Axians**\n**SPIE**\n\nSur les réseaux des opérateurs et towercos : Bouygues Telecom, Free, Orange, SFR, Cellnex, TDF.",
     suggestions: [
       { label: "Nos services pour ces opérateurs", nextId: "services" },
       { label: "Nous contacter", nextId: "contact" },
@@ -118,7 +118,7 @@ const nodes: Record<string, Node> = {
 
   about: {
     message:
-      "**NJTECH Solution** est spécialiste du déploiement, de l'intégration et de la maintenance des infrastructures télécom 4G et 5G en France.\n\nCréée en 2021, l'entreprise intervient en sous-traitance clé en main pour les intégrateurs, avec plus de 5 ans d'expérience terrain : 3 équipes de monteurs, 1 étancheur, 1 conducteur de travaux et un bureau d'étude intégré.",
+      "**NJTECH Solution** est spécialiste du déploiement, de l'intégration et de la maintenance des infrastructures télécom 4G et 5G en France.\n\nCréée en 2021, l'entreprise intervient en sous-traitance clé en main pour les intégrateurs, avec plus de 5 ans d'expérience terrain : des équipes de monteurs, un étancheur, 1 conducteur de travaux et un bureau d'étude intégré.",
     suggestions: [
       { label: "Nos certifications", nextId: "certifications" },
       { label: "Nos partenaires", nextId: "partners" },
@@ -128,7 +128,7 @@ const nodes: Record<string, Node> = {
   },
   stats: {
     message:
-      "NJTECH en chiffres :\n\n**5 ans +** d'expérience terrain\n**3** équipes de monteurs\n**100 %** sécurité gérée en interne (PPSPS, VIC)\n**IDF · Normandie**, équipes mobiles partout en France",
+      "NJTECH en chiffres :\n\n**5 ans +** d'expérience terrain\n**Des équipes** de monteurs et un étancheur\n**100 %** sécurité gérée en interne (PPSPS, VIC)\n**IDF · Normandie**, équipes mobiles partout en France",
     suggestions: [
       { label: "Nos services", nextId: "services" },
       { label: "Nous contacter", nextId: "contact" },
@@ -225,7 +225,7 @@ export default function ChatBot() {
         <div className="flex shrink-0 items-center justify-between border-b border-white/[0.07] px-4 py-3.5">
           <div className="flex items-center gap-3">
             <Image
-              src="/njtech-logo-light.png"
+              src="/brand/njtech-logo-light-v2.png"
               alt="NJTECH"
               width={356}
               height={397}

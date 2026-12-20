@@ -12,34 +12,25 @@ const partners = [
     logoW: 434,
     logoH: 181,
     role: "Intégrateur télécom",
-    desc: "Aménagement de sites radio 4G / 5G pour le compte des opérateurs : VIC, travaux, swaps d'antennes, PPSPS et DOE.",
+    desc: "Aménagement de sites radio 4G / 5G : VIC, travaux, swaps d'antennes, ajouts de secteurs, PPSPS et DOE.",
     geo: "Île-de-France · Normandie",
-    tag: "Partenaire stratégique",
+    tag: "Donneur d'ordre",
   },
   {
-    name: "Bouygues Telecom",
-    logo: "/images/BouyguesTelecom.png",
-    logoW: 130,
-    logoH: 36,
-    role: "Opérateur mobile",
-    desc: "Installation, calage et mise en service d'antennes 4G / 5G sur sites neufs et existants, en zones urbaines et péri-urbaines.",
-    geo: "Paris · Île-de-France",
-    tag: "Sites 4G / 5G",
-  },
-  {
-    name: "Free Mobile",
-    logo: "/images/FreeMobile.png",
-    logoW: 110,
-    logoH: 36,
-    role: "Opérateur mobile",
-    desc: "Aménagement de sites radio, maintenance préventive et corrective sur pylônes et toits terrasses en région Sud et Ouest.",
-    geo: "Île-de-France · Normandie",
-    tag: "Maintenance & déploiement",
+    name: "SPIE",
+    logo: "/images/Spie.png",
+    logoW: 263,
+    logoH: 181,
+    role: "Intégrateur télécom",
+    desc: "Travaux d'aménagement et de modernisation de sites radio, du démarrage chantier jusqu'à la recette.",
+    geo: "Île-de-France",
+    tag: "Donneur d'ordre",
   },
 ];
 
 const secondary = [
-  { name: "SPIE", logo: "/images/Spie.png", w: 263, h: 181 },
+  { name: "Bouygues Telecom", logo: "/images/BouyguesTelecom.png", w: 130, h: 36 },
+  { name: "Free Mobile", logo: "/images/FreeMobile.png", w: 110, h: 36 },
   { name: "Orange", logo: "/images/Orange.png", w: 90, h: 32 },
   { name: "SFR", logo: "/images/SFR.png", w: 58, h: 32 },
   { name: "Cellnex", logo: "/images/Cellnex.png", w: 100, h: 32 },
@@ -64,11 +55,11 @@ export default function Clients() {
               <br className="hidden md:block" /> du secteur télécom.
             </>
           }
-          description="NJTECH Solution intervient sur des projets stratégiques auprès d'opérateurs et d'intégrateurs de premier plan."
+          description="NJTECH intervient en sous-traitance pour les intégrateurs Axians et SPIE, sur les sites des opérateurs mobiles et des towercos."
         />
 
         {/* Cartes des partenaires principaux */}
-        <div className="mt-16 grid gap-4 md:grid-cols-3">
+        <div className="mx-auto mt-16 grid max-w-4xl gap-4 md:grid-cols-2">
           {partners.map((p, i) => (
             <motion.div
               key={p.name}
@@ -129,7 +120,7 @@ export default function Clients() {
           className="mt-14 border-t border-white/[0.07] pt-10"
         >
           <div className="text-eyebrow mb-8 text-center font-bold tracking-[0.3em] text-white/55 uppercase">
-            Également partenaires de
+            Sur les réseaux de
           </div>
           <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-5">
             {secondary.map((s, i) => (

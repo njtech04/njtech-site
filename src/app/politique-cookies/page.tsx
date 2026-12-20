@@ -97,14 +97,15 @@ export default function PolitiqueCookiesPage() {
         </thead>
         <tbody>
           <tr>
-            <td>[À COMPLÉTER — ex. Plausible Analytics]</td>
-            <td>Mesure d'audience anonymisée</td>
-            <td>[À COMPLÉTER]</td>
-            <td>[À COMPLÉTER — UE/hors UE]</td>
+            <td>Aucun outil actif à ce jour</td>
+            <td>
+              Mesure d&apos;audience anonymisée (si activée : Plausible Analytics, sans cookie)
+            </td>
+            <td>—</td>
+            <td>Union européenne</td>
           </tr>
         </tbody>
       </table>
-      <div className="note">Si aucun outil d'analyse n'est utilisé, supprimez cette section.</div>
 
       <h2 id="duree">Durée de vie des cookies</h2>
       <p>
@@ -172,10 +173,6 @@ export default function PolitiqueCookiesPage() {
         Le site njtech.fr n'intègre pas, à ce jour, de contenus embarqués de réseaux sociaux
         (boutons de partage, vidéos YouTube, etc.) susceptibles de déposer des cookies tiers sans
         votre consentement préalable.
-      </p>
-      <p>
-        [À COMPLÉTER — si des widgets tiers sont intégrés, les lister ici avec leur politique de
-        cookies respective]
       </p>
 
       <h2 id="contact">Contact</h2>

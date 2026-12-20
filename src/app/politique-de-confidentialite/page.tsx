@@ -57,7 +57,8 @@ export default function PolitiqueConfidentialitePage() {
           <strong>Email :</strong> <a href={mailtoHref}>{contact.email}</a>
         </li>
         <li>
-          <strong>Contact RGPD / DPO :</strong> [À COMPLÉTER — ex. rgpd@njtech.fr si DPO désigné]
+          <strong>Contact RGPD :</strong> contact@njtech.fr (pas de délégué à la protection des
+          données désigné)
         </li>
       </ul>
 
@@ -160,10 +161,12 @@ export default function PolitiqueConfidentialitePage() {
           infrastructure
         </li>
         <li>
-          <strong>Service de messagerie :</strong> [À COMPLÉTER] — traitement des emails entrants
+          <strong>Envoi du formulaire :</strong> OVH SAS — le message est transmis par
+          l&apos;hébergement du site, sans service tiers
         </li>
         <li>
-          <strong>Outil analytics :</strong> [À COMPLÉTER si applicable] — mesure d'audience
+          <strong>Messagerie :</strong> Microsoft (Microsoft 365) — réception et traitement des
+          e-mails
         </li>
       </ul>
       <p>
@@ -184,8 +187,9 @@ export default function PolitiqueConfidentialitePage() {
         <li>Règles d'entreprise contraignantes (Binding Corporate Rules)</li>
       </ul>
       <p>
-        [À COMPLÉTER — préciser les sous-traitants concernés et les garanties effectivement mises en
-        place]
+        Le site est hébergé en France par OVH. La messagerie Microsoft 365 peut impliquer des
+        transferts vers les États-Unis, encadrés par le Data Privacy Framework et les clauses
+        contractuelles types de la Commission européenne.
       </p>
 
       <h2 id="droits">Vos droits</h2>

@@ -10,7 +10,7 @@ import HomeCta from "@/components/sections/home/HomeCta";
 export const metadata: Metadata = {
   title: "À propos",
   description:
-    "Découvrez NJTECH Solution : plus de 5 ans d'expérience terrain, 3 équipes de monteurs, un étancheur et un bureau d'étude intégré. Sous-traitance clé en main pour intégrateurs.",
+    "Découvrez NJTECH Solution : plus de 5 ans d'expérience terrain, des équipes de monteurs, un étancheur et un bureau d'étude intégré. Sous-traitance clé en main pour intégrateurs.",
 };
 
 export default function AboutPage() {

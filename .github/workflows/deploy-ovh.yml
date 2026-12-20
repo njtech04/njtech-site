@@ -29,8 +29,6 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
-        env:
-          NEXT_PUBLIC_WEB3FORMS_KEY: ${{ secrets.NEXT_PUBLIC_WEB3FORMS_KEY }}
 
       - name: Récupérer la branche deploy (historique conservé pour OVH)
         uses: actions/checkout@v4
